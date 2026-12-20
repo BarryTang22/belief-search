@@ -8,6 +8,7 @@
 !/belief_search/
 !/distil/
 !/configs/
+!/docs/
 
 __pycache__/
 *.py[cod]
