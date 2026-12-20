@@ -18,9 +18,13 @@
 
 ![BeliefSearch uses a question about a high jumper to select video segments. The model spots NZL on the athlete’s jersey, and the controller updates the probability of each segment.](docs/overview.png)
 
+## Data and checkpoints
+
+Due to licensing and project constraints, the data and trained checkpoints are not included in this repository. To request access, please email [barrytang19@gmail.com](mailto:barrytang19@gmail.com).
+
 ## Quickstart
 
-This example uses the base [Qwen3-VL-8B-Instruct](https://huggingface.co/Qwen/Qwen3-VL-8B-Instruct) model. To evaluate the trained method, supply a [fine-tuned checkpoint](docs/inference.md#checkpoints). The repository does not include videos, annotations, distilled traces, or trained weights.
+This example uses the base [Qwen3-VL-8B-Instruct](https://huggingface.co/Qwen/Qwen3-VL-8B-Instruct) model. To evaluate the trained method, supply a [fine-tuned checkpoint](docs/inference.md#checkpoints).
 
 <details>
 <summary><strong>CPU demo</strong> · Try the controller without a video or model weights</summary>
